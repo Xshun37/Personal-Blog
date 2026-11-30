@@ -1,7 +1,7 @@
 ---
 title: "PCA 原理篇: Principal Component Analysis"
 published: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-30
 draft: false
 pinned: false
 description: "PCA 是一种极为常用且经典的无监督学习算法，为高维数据的降维表示提供了可能. 本文将演示 PCA 底层的完整数学推导，并做一定概念上的拓展. "
@@ -934,6 +934,8 @@ PSD 不唯一，显然 $\frac{X_c}{\sqrt{n}}$ 也是协方差矩阵的一个 PSD
 $$
 \lVert \Sigma \rVert_* = \lVert L \rVert_F^2 = \sum_{i=1}^d \lambda_i
 $$
+
+下面的图示可能帮助您理解载荷与方差贡献率：
 
 <figure style="margin:1.5rem 0;text-align:center;line-height:1.5;">
   <div style="display:inline-block;padding:.55rem 1.3rem;border:1px solid #8492a6;border-radius:8px;background:rgba(132,146,166,.12);">

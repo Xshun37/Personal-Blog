@@ -1,7 +1,7 @@
 ---
 title: "PCA 代码篇：Python 实现与 Hi-C 复现"
-published: 2026-11-26
-updated: 2026-11-26
+published: 2026-11-30
+updated: 2026-11-30
 draft: false
 pinned: false
 description: "Hi-C 通过高通量测序构建起全基因组水平的接触矩阵，本文将复现原文献中数据分析的完整流程，通过 PCA 算法对矩阵进行降维，就足以找到三维基因组学中的一个重要结论. "
