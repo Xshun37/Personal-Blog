@@ -491,7 +491,7 @@ plt.show()
 
 ## 如何分析 PCA 的参数
 
-前面我们创建的 PCA 实例中还可以取出许多我们关心的参数：
+前面我们创建的 PCA 实例中可以取出许多我们关心的参数：
 
 ```python wrap
 print("解释方差:", pca.explained_variance_)
@@ -523,7 +523,16 @@ print("载荷矩阵:\n", loadings.round(3))
 
 4. **重构 MSE**
 
-   MSE 是逐元素平均均方误差 (Mean Squared Error)，和先前的重构误差有一定区别，对特征也做了平均。在保留全部主成分的情况下 MSE 必然为 0，参考价值其实不大，但可以像贡献率一样设定一个阈值，保留低于该阈值时已选的主成分. 
+   MSE 是逐元素平均均方误差 (Mean Squared Error)，在对样本平均的基础上，对特征也做了平均。在保留全部主成分的情况下 MSE 必然为 0，参考价值其实不大，但可以像贡献率一样设定一个阈值，保留低于该阈值时已选的主成分. 
+
+   > [!warning]
+   > 注意，Python 的 scikit-learn 库考虑了方差的无偏估计，这意味着重构 MSE 并不精确地等同于 $\frac {\Sigma_{i=k+1}^d \lambda_i} d$，而是相差了一个系数，即
+   > 
+   > $$
+   > \text{MSE} = \frac{n-1}{n} \frac {\Sigma_{i=k+1}^d \lambda_i} d
+   > $$
+   >
+   > 其中，$d$ 为特征数. 详细可见 [无偏方差](../pca-math/#无偏方差)
 
 5. **载荷矩阵 (loading matrix) 与白化 (Whiten)**
 
@@ -575,7 +584,7 @@ print("载荷矩阵:\n", loadings.round(3))
 		</div>
 	</div>
 	</figure>
-
-全篇完. 
+    
+全文完.
 
 -*-
