@@ -1,7 +1,7 @@
 ---
 title: "PCA 原理篇: Principal Component Analysis"
 published: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-02
 draft: false
 pinned: false
 description: "PCA 是一种极为常用且经典的无监督学习算法，为高维数据的降维表示提供了可能. 本文将演示 PCA 底层的完整数学推导，并做一定概念上的拓展. "
